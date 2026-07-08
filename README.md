@@ -1,7 +1,7 @@
 # Fraud Detection Modeling Project
 
 ## Overview
-This project explores fraud detection on synthetic financial transaction data (500k rows, 44 features).  
+This project explores fraud detection on financial transaction data (500k rows, 44 features).  
 It consists of two main parts:
 - **EDA** (fraud_analysis_eda.ipynb): transaction trends, customer behaviour, merchant risk, and geography.  
 - **Modeling** (fraud_modeling.ipynb): clustering exploration, supervised fraud prediction, feature importance, deployment pipeline.
